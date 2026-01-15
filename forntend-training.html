@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trivikra Tech | Webdevelopment Training</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- remixi Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- ===== UI Trainig Css ======-->
+    <link rel="stylesheet" href="/css/ui-training.css">
+</head>
+
+<body>
+
+     <!-- ==== Pointer ===== -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="nav-container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="/assets/LOGO white.png" alt="Logo" class="nav-logo">
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- COLLAPSE MENU -->
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <!-- CLOSE BUTTON (MOBILE ONLY) -->
+                <button class="nav-close-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-label="Close menu">
+                    ✕
+                </button>
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/service.html" role="button">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/uiuxdesign-service.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/webdevelopment-service.html">Web Development</a></li>
+                            <li><a class="dropdown-item" href="/appdevelopment-service.html">App Development</a></li>
+                            <li><a class="dropdown-item" href="/softwaredevelopment-service.html">Software
+                                    Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-service.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/enterprice-service.html">Enterprise Solutions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/training.html" role="button">
+                            Training
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/ui-training.html">UI Design</a></li>
+                            <li><a class="dropdown-item" href="/ux-training.html">UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-design-training.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-development-training.html">UI UX Design &
+                                    Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-training.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/forntend-training.html">Frontend Development</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="/blog.html">Blogs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact.html">Contact</a></li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="nav-btn btn btn-primary px-4" data-bs-toggle="modal"
+                            data-bs-target="#bookCallModal">
+                            Book a Call
+                        </button>
+                    </li>
+
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- BOOK A CALL MODAL -->
+    <div class="modal fade" id="bookCallModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <!-- MODAL HEADER -->
+                <div class="modal-header">
+                    <h5 class="modal-title">Book a Call</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <!-- MODAL BODY -->
+                <div class="modal-body">
+                    <form id="bookCallForm">
+
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="Enter your phone number"
+                                required>
+                        </div>
+
+                        <!-- 🔥 SERVICE / COURSE SELECT -->
+                        <div class="mb-3">
+                            <label class="form-label">Select Service / Course</label>
+                            <select name="service" class="form-select" required>
+                                <option value="">Select an option</option>
+
+                                <optgroup label="Services">
+                                    <option>UI UX Design</option>
+                                    <option>Web Development</option>
+                                    <option>App Development</option>
+                                    <option>Software Development</option>
+                                </optgroup>
+
+                                <optgroup label="Courses">
+                                    <option>UI Design Course</option>
+                                    <option>UX Design Course</option>
+                                    <option>UI UX Design Course</option>
+                                    <option>Frontend Development Course</option>
+                                    <option>Graphic Design Course</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="3"
+                                placeholder="Tell us about your requirement"></textarea>
+                        </div>
+
+                        <!-- Hidden tracking field -->
+                        <input type="hidden" name="source" value="Book Call Modal">
+
+                        <button type="submit" class="open-btn btn-primary w-100">
+                            Submit
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="fontendtraining-hero d-flex align-items-center">
+        <div class="overlay"></div>
+
+        <div class="container hero-content min-vh-100 d-flex align-items-center">
+            <div class="row align-items-center text-center text-lg-start gy-4 w-100">
+
+                <h1 class="hero-title">
+                    Professional Front-End Development Training Program
+                </h1>
+
+                <p class="hero-subtitle mx-auto">
+                    Become a job-ready Front-End Developer with hands-on training in HTML5, CSS3, JavaScript, React JS,
+                    responsive UI development, Git, and real-world project workflows. Designed for beginners, students,
+                    and working professionals looking to build scalable modern web interfaces.
+                </p>
+
+                <div class="hero-buttons d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="#syllabus" class="hero-btn btn-primary btn-lg">Explore Syllabus</a>
+                    <a href="#" class="hero-btn-out btn-outline-primary btn-lg" data-bs-toggle="modal"
+                        data-bs-target="#bookCallModal">Schedule a call</a>
+                </div>
+
+                <div class="stats-row mx-auto">
+                    <div class="row hero-stats mt-2 text-center">
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="200">0</h3>
+                            <p>Projects Completed</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="150">0</h3>
+                            <p>Students Trained</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="4">0</h3>
+                            <p>Months Full-Time Training</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="95">0</h3>
+                            <p>Placement Success</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!-- ========= about Program ========== -->
+    <section class="program-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT SIDE : ACCORDION -->
+                <div class="col-lg-6">
+
+                    <div class="section-subtitle">About the Program</div>
+                    <h2 class="section-title">Front-End Development Training</h2>
+
+                    <div class="accordion" id="uiAccordion">
+
+                        <!-- Accordion Item 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#uiOne"
+                                    data-image="./assets/whatisdevelopment.png">
+                                    What is Front-End Development? (Simplified Explanation)
+                                </button>
+                            </h2>
+                            <div id="uiOne" class="accordion-collapse collapse show" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    Front-End Development focuses on building the part of websites and web applications
+                                    that users directly interact with. It includes creating responsive layouts, styling,
+                                    animations, and functional UI components using HTML, CSS, JavaScript, and modern
+                                    frameworks like React.
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/whatisdevelopment.png"
+                                        class="img-fluid mobile-accordion-img mt-3" alt="Front-end Development">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#uiTwo" data-image="./assets/work.jpg">
+                                    What Will Students Learn & Build in This Course?
+                                </button>
+                            </h2>
+                            <div id="uiTwo" class="accordion-collapse collapse" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    After completing this training, students will be able to:
+                                    <ul class="mt-2">
+                                        <li>Build responsive websites using HTML5, CSS3 & Flex/Grid</li>
+                                        <li>Develop interactive UI components using JavaScript & DOM</li>
+                                        <li>Work with modern frameworks like React for scalable web apps</li>
+                                        <li>Integrate APIs and handle real-world data</li>
+                                        <li>Use Git & GitHub for version control and project deployment</li>
+                                        <li>Create portfolio projects for jobs, internships & freelance work</li>
+                                    </ul>
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/work.jpg" class="img-fluid mobile-accordion-img mt-3"
+                                        alt="Front-end Course Outcomes">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#uiThree" data-image="./assets/achivement.jpg">
+                                    Is This Training Suitable for Beginners & Freshers?
+                                </button>
+                            </h2>
+                            <div id="uiThree" class="accordion-collapse collapse" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    Yes, this Front-End Development Training is beginner-friendly. <br>
+                                    No coding experience is required. Sessions start from basics and gradually move
+                                    toward
+                                    advanced development including JavaScript ES6+, React, and real-world project
+                                    workflows.
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/achivement.jpg" class="img-fluid mobile-accordion-img mt-3"
+                                        alt="Front-end Training for Freshers">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE : IMAGE (Desktop only) -->
+                <div class="col-lg-6 text-center">
+                    <img id="accordionImage" src="./assets/whatisdevelopment.png"
+                        alt="Front-End Development Illustration" class="ui-image img-fluid fade-in">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========= join Program ========== -->
+    <section class="join-section py-5">
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="mb-5">
+                <p class="section-subtitle">Join The Program</p>
+                <h2 class="section-title">Who Should Join This Front-End Development Course</h2>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-lightning-fill"></i>
+                            </span>
+                            <h5>Who Is This Course For?</h5>
+                        </div>
+                        <p>
+                            This Front-End Development Training Program is ideal for learners who want to build
+                            responsive websites, master HTML, CSS, JavaScript, and React, and become job-ready
+                            front-end developers with real projects and portfolio outcomes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-backpack-fill"></i>
+                            </span>
+                            <h5>Students & Freshers</h5>
+                        </div>
+                        <p>
+                            Perfect for students and fresh graduates who want to enter the IT field with strong
+                            front-end skills, modern frameworks, and a job-focused portfolio for internships and
+                            placements.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-code-slash"></i>
+                            </span>
+                            <h5>Aspiring Front-End Developers</h5>
+                        </div>
+                        <p>
+                            Suitable for individuals who want to learn programming fundamentals, UI development,
+                            JavaScript interactivity, and real-world frontend workflows using React and APIs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-brush-fill"></i>
+                            </span>
+                            <h5>Graphic & UI Designers</h5>
+                        </div>
+                        <p>
+                            Great for designers who want to translate static UI layouts into functional web components,
+                            understand layout systems, and learn HTML, CSS & responsive design for production
+                            environments.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-terminal-fill"></i>
+                            </span>
+                            <h5>Beginner Programmers</h5>
+                        </div>
+                        <p>
+                            Ideal for beginners with little or no coding background who want to start learning the
+                            fundamentals of HTML, CSS, JavaScript, DOM manipulation, and structured front-end
+                            development.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-signpost-2-fill"></i>
+                            </span>
+                            <h5>Career Switchers</h5>
+                        </div>
+                        <p>
+                            A strong choice for working professionals planning to switch into software development
+                            with training that focuses on hands-on coding, real projects, Git, and job-ready skills.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ========= What will You Learn ========== -->
+    <section class="learn-section py-5">
+        <div class="container">
+
+            <!-- Subtitle -->
+            <p class="section-subtitle">What Will You Learn</p>
+
+            <!-- Main Title -->
+            <h2 class="section-title">What Will You Learn in Front-End Development Training</h2>
+
+            <!-- Secondary Title -->
+            <h5 class="mt-4 learn-secondary-title">What Students Get From Us</h5>
+
+            <!-- Paragraph -->
+            <p class="learn-desc mt-2">
+                This Front-End Development Training covers the complete workflow required to build modern,
+                responsive, and interactive web interfaces. You will learn HTML5, CSS3, JavaScript, API integration,
+                and React development along with deployment, Git version control, and real-world project execution.
+                By the end of the course, students build multiple portfolio-ready projects aligned with industry
+                standards and job requirements for Front-End Developer roles.
+            </p>
+
+            <!-- Key Skills -->
+            <h5 class="learn-secondary-title mt-4">Key Skills You Will Learn</h5>
+
+            <div class="row g-3 mt-2">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">HTML5 & Semantic Markup</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">CSS3, Flexbox & Grid Layouts</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Responsive Web Design</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">JavaScript & DOM Manipulation</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">React Components & Hooks</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">API Integration & State Handling</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Git & GitHub Version Control</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Deploying Live Web Projects</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Portfolio-Ready Project Work</div>
+                </div>
+
+            </div>
+
+            <!-- Center Button -->
+            <div class="text-center mt-5">
+                <a href="#" class="btn syllabus-btn">View Syllabus</a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- SYLLABUS SECTION -->
+    <section id="syllabus" class="curriculum-section py-5">
+        <div class="container">
+            <div class="text-start mb-4">
+                <!-- Subtitle -->
+                <p class="section-subtitle">What Will You Learn</p>
+
+                <!-- Main Title -->
+                <h2 class="section-title">Syllabus That You Learn</h2>
+            </div>
+
+            <div class="row gx-5 align-items-start">
+
+                <!-- LEFT -->
+                <div class="col-lg-7">
+
+                    <!-- Accordion -->
+                    <div class="accordion" id="modulesAccordion">
+
+                        <!-- Week 1 -->
+                        <div class="accordion-item module-card module-card--active mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingOne">
+                                <button class="accordion-button module-btn" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Week 1: HTML — Structure & Fundamentals
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Role of HTML in Web Development</li>
+                                        <li>HTML Document Structure</li>
+                                        <li>Headings, Paragraphs, Links & Lists</li>
+                                        <li>Images, Tables & Form Elements</li>
+                                        <li>Semantic HTML (header, section, footer, article)</li>
+                                        <li>Accessibility and HTML Best Practices</li>
+                                        <li><strong>Mini Project:</strong> Build a Personal Bio Page using HTML</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 2 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingTwo">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                    aria-controls="collapseTwo">
+                                    Week 2: CSS — Styling the Web
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Inline, Internal & External CSS</li>
+                                        <li>Colors, Typography, Spacing & Backgrounds</li>
+                                        <li>CSS Box Model & Display</li>
+                                        <li>Flexbox & CSS Grid Layout</li>
+                                        <li>Pseudo Classes, Hover & Transition Effects</li>
+                                        <li>Responsive Design & Media Queries</li>
+                                        <li><strong>Mini Project:</strong> Convert Bio Page into Portfolio Layout using
+                                            Flexbox & Grid</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 3 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingThree">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                    aria-controls="collapseThree">
+                                    Week 3: Bootstrap — Rapid UI Development
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Bootstrap Grid System (Container, Rows, Columns)</li>
+                                        <li>Navbar, Cards, Buttons & Modals</li>
+                                        <li>Bootstrap Forms & Validation Styles</li>
+                                        <li>Bootstrap Utility Classes</li>
+                                        <li>Responsive Development Using Components</li>
+                                        <li><strong>Mini Project:</strong> Create a Responsive Landing Page using
+                                            Bootstrap</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 4 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingFour">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false"
+                                    aria-controls="collapseFour">
+                                    Week 4: JavaScript — Interactivity & Logic
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Variables, Operators, Loops & Functions</li>
+                                        <li>DOM Manipulation & Query Selectors</li>
+                                        <li>Events, Event Listeners & Form Validation</li>
+                                        <li>Arrays, Objects & Local Storage</li>
+                                        <li>Fetch API & Data Handling</li>
+                                        <li><strong>Mini Project:</strong> Build a Form Validator / Calculator App using
+                                            JavaScript</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Hidden Modules -->
+                    <div class="collapse" id="moreModules">
+                        <div class="accordion mt-3" id="modulesAccordionHidden">
+
+                            <!-- Week 5 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingFive">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false"
+                                        aria-controls="collapseFive">
+                                        Week 5: React.js — Components & Fundamentals
+                                    </button>
+                                </h2>
+                                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                    data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Why React? JSX & Virtual DOM</li>
+                                            <li>Components, Props & State</li>
+                                            <li>Handling Events & User Inputs</li>
+                                            <li>useState & useEffect Hooks</li>
+                                            <li><strong>Mini Project:</strong> Build a To-Do App with Local Storage</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Week 6 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingSix">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false"
+                                        aria-controls="collapseSix">
+                                        Week 6: React.js — Advanced Concepts & API Integration
+                                    </button>
+                                </h2>
+                                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                    data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>React Router & Navigation</li>
+                                            <li>Conditional Rendering</li>
+                                            <li>API Integration using Fetch/Axios</li>
+                                            <li>State Management Techniques</li>
+                                            <li>Optimization & Reusable Components</li>
+                                            <li><strong>Mini Project:</strong> Build a Weather App using Open API</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Week 7 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingSeven">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false"
+                                        aria-controls="collapseSeven">
+                                        Week 7: AI Tools, Deployment & Git Workflows
+                                    </button>
+                                </h2>
+                                <div id="collapseSeven" class="accordion-collapse collapse"
+                                    aria-labelledby="headingSeven" data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Using ChatGPT for Code Debugging</li>
+                                            <li>GitHub Copilot for Smart Code Suggestions</li>
+                                            <li>Version Control with Git & GitHub</li>
+                                            <li>Project Deployment (Netlify / Vercel)</li>
+                                            <li>Documentation & Collaboration Tools</li>
+                                            <li><strong>Mini Project:</strong> AI-Enhanced Portfolio Update</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- View All -->
+                    <a class="view-all-btn text-primary d-block mt-2 mb-3" data-bs-toggle="collapse"
+                        data-bs-target="#moreModules">
+                        View All
+                    </a>
+
+                    <!-- Tools Section -->
+                    <div class="tools-section">
+                        <h5 class="tools-title">Tools You'll Learn</h5>
+                        <div class="tools-wrap">
+                            <div class="tool-box">VS Code</div>
+                            <div class="tool-box">Git & GitHub</div>
+                            <div class="tool-box">Bootstrap</div>
+                            <div class="tool-box">React.js</div>
+                            <div class="tool-box">Axios / Fetch</div>
+                            <div class="tool-box">Chrome DevTools</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <button class="download-btn btn-primary mt-4 openDownloadForm" data-bs-toggle="modal"
+                        data-bs-target="#bookCallModal">
+                        Download Syllabus
+                    </button>
+
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-lg-5">
+                    <div class="card right-card">
+                        <img src="./assets/About us image.png" class="right-image">
+                        <div class="right-desc">
+                            This 7-week structured training program focuses on front-end development, React, Git &
+                            deployment with portfolio projects.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ====== WHAT YOU WILL GET ====== -->
+    <div class="container py-5">
+        <!-- Headings -->
+        <p class="section-subtitle">What You Will Get</p>
+        <h2 class="section-title mb-4">What You Will Get From This Front-End Development Training</h2>
+
+        <!-- Benefits -->
+        <div class="benefit row g-3 justify-content-center mb-5">
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Live.jpg" class="icon mb-2" />
+                    <p>Live/Recorded<br>Classes</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Practical.jpg" class="icon mb-2" />
+                    <p>Practical<br>Coding Tasks</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Mentor.jpg" class="icon mb-2" />
+                    <p>Mentor<br>Support</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/ReallUI.jpg" class="icon mb-2" />
+                    <p>Real-World<br>Examples</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Protfolio.jpg" class="icon mb-2" />
+                    <p>Portfolio<br>Building</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Projects -->
+        <h5 class="section-subtitle fw-bold mb-3">Projects That You Will Build</h5>
+        <div class="row g-4 mb-5">
+
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 1</h5>
+                        <h3>Landing Page (HTML + CSS)</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 2</h5>
+                        <h3>Bootstrap Website</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 3</h5>
+                        <h3>React Web Application</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Career Outcome -->
+        <h5 class="section-title mb-3">Career Outcome</h5>
+        <div class="row g-3 mb-5">
+
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-seedling-line fs-2"></i>
+                    </div>
+                    <h4>Beginner</h4>
+                    <p>Front-End Intern / Web Intern</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-bar-chart-line fs-2"></i>
+                    </div>
+                    <h4>Intermediate</h4>
+                    <p>Junior Front-End Developer</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-award-line fs-2"></i>
+                    </div>
+                    <h4>Skilled</h4>
+                    <p>Front-End Developer / React Developer</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Certifications -->
+        <h5 class="section-title mb-3">Certification After Training</h5>
+        <div class="row g-3 mb-5">
+
+            <div class="col-12 col-md-6">
+                <img src="./assets/courselatter.jpg" class="w-100 rounded border">
+            </div>
+
+            <div class="col-12 col-md-6">
+                <img src="./assets/internshiplatter.jpg" class="w-100 rounded border">
+            </div>
+
+        </div>
+
+        <div class="text-center">
+            <button class="hero-btn btn-primary px-4 py-2 rounded">View Syllabus</button>
+        </div>
+
+    </div>
+
+
+
+
+
+    <!-- ===== why choose us ===== -->
+    <section class="why-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="why-subtitle">Why Choose Us?</p>
+            <h2 class="why-title mb-5">Why Choose Our Front-End Development Training?</h2>
+
+            <!-- Feature Cards -->
+            <div class="row g-4 mb-5">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/innovation.png" alt="Practical Learning">
+                        </div>
+                        <h5>Practical, Project-Based Learning</h5>
+                        <p>
+                            Our training focuses on hands-on development using HTML, CSS, JavaScript, Bootstrap,
+                            and React. Students learn by building real-world projects rather than just watching theory.
+                            Every module includes structured assignments and functional mini-projects to strengthen
+                            skills.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/quality.png" alt="Industry Curriculum">
+                        </div>
+                        <h5>Industry-Ready Curriculum</h5>
+                        <p>
+                            Our syllabus is designed based on modern front-end development standards, including
+                            responsive design, React components, API integration, Git workflows, and deployment.
+                            Students learn exactly what companies expect from front-end developers today.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/value.png" alt="Career Support">
+                        </div>
+                        <h5>Portfolio & Career Support</h5>
+                        <p>
+                            Along with skill training, we help students build a job-ready portfolio with live
+                            projects, GitHub repositories, and deployment demos. This makes interviews easier and
+                            enhances hiring opportunities for internships, junior roles, and freelance projects.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Box -->
+            <div class="cta-box">
+                <h4>Want to See What Students Build?</h4>
+                <p>
+                    Our learners create responsive websites, bootstrap layouts, and React-based applications during
+                    training. These projects become part of their GitHub portfolio and deployment showcase, helping them
+                    stand out for front-end developer roles and freelance opportunities.
+                </p>
+
+                <div class="cta-actions">
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/dribbble.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </a>
+
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/linkedin.png" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="#" class="cta-btn mt-2">
+                        <img src="./icons/phone.png" alt="Contact">
+                        <span>Contact Us</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- ====== FAQ ====== -->
+    <section class="faq-slider">
+        <div class="faq-slider">
+            <h2 class="section-title mb-4">FAQs - Front-End Development Training</h2>
+
+            <div class="faq-slider">
+
+                <div class="faq-track">
+
+                    <div class="faq-card">
+                        <h6>Q1. What is this Front-End Development course about?</h6>
+                        <p>
+                            This training prepares students for front-end developer roles by teaching HTML, CSS,
+                            JavaScript, Bootstrap, React, and modern development workflows.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q2. Do I need prior coding experience to join?</h6>
+                        <p>
+                            No, the training starts from basics so beginners, college students, and career-switchers can
+                            join easily.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q3. Who is this course ideal for?</h6>
+                        <p>
+                            Ideal for students, freshers, aspiring developers, designers transitioning into coding, and
+                            professionals switching to software development.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q4. What is the duration & schedule?</h6>
+                        <p>
+                            The program runs for 7–8 weeks with structured modules, practice sessions, and project
+                            building.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q5. How can I enroll?</h6>
+                        <p>
+                            Enrollment can be done through our website or by contacting our coordinator for upcoming
+                            batch details.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q6. Does this course include placement assistance?</h6>
+                        <p>
+                            Yes, placement assistance includes portfolio review, resume optimization, LinkedIn support,
+                            and interview preparation — not job guarantee.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q7. Can I add the certificate to LinkedIn & resume?</h6>
+                        <p>
+                            Absolutely! Certificate is digital and can be added to LinkedIn, GitHub, and CV for
+                            credibility.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q8. What support do I get after course completion?</h6>
+                        <p>
+                            Graduates receive continued guidance on portfolio improvements, interviews, and freelance
+                            mentorship.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q9. Is training available online or offline?</h6>
+                        <p>
+                            Both online live sessions and offline studio-based batches are available based on schedule.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q10. How is this different from YouTube or free tutorials?</h6>
+                        <p>
+                            This is structured, guided training with mentor feedback, projects, assignments, portfolio
+                            building, and career support.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="faq-track mt-5 desktop-display">
+
+                    <div class="faq-card">
+                        <h6>Q11. Which tools & technologies are covered?</h6>
+                        <p>
+                            HTML5, CSS3, Bootstrap, JavaScript, React, Git, GitHub, DevTools, API Integration, and
+                            Deployment workflows.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q12. Will I learn React in this course?</h6>
+                        <p>
+                            Yes, React modules cover components, hooks, state management, routing, API data handling,
+                            and deployment.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q13. Will I build real projects?</h6>
+                        <p>
+                            Yes! Multiple mini projects plus 1 main React project that becomes part of your GitHub
+                            portfolio.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q14. Do I need a laptop for this training?</h6>
+                        <p>
+                            Yes, a laptop is required since this is a coding & development-oriented program.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q15. Are weekly assignments provided?</h6>
+                        <p>
+                            Yes, each module includes coding exercises, assignments, and debugging tasks for practice.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q16. Will I learn deployment?</h6>
+                        <p>
+                            Yes, you will deploy projects using GitHub, Netlify, or Vercel and learn hosting workflows.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q17. Will I get mentor feedback on my code?</h6>
+                        <p>
+                            Yes, code reviews are part of the training to improve quality, structure, and coding
+                            standards.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q18. Will I receive a certificate after completion?</h6>
+                        <p>
+                            Yes, you will earn a Front-End Development Training Certificate after fulfilling project
+                            requirements.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q19. How many projects will I build?</h6>
+                        <p>
+                            You will build mini projects (Landing Pages, Bootstrap UI, JavaScript Apps) and a React
+                            capstone project.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q20. What job roles can I apply for after completion?</h6>
+                        <p>
+                            Front-End Intern, Junior Front-End Developer, React Developer (Junior), UI Developer, and
+                            Freelance Web Developer.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ====== contact From ====== -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row align-items-start g-5">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                    <h2 class="contact-title">
+                        Start Your UX/UI Design<br>
+                        Career With the Right Guidance
+                    </h2>
+
+                    <p class="contact-highlight">
+                        Got questions about our training programs? Tell us what you're aiming for!
+                    </p>
+
+                    <p class="contact-desc">
+                        Whether you're a beginner, student, or career switcher, share your goals and we’ll help you pick
+                        the right UX/UI training track. From learning to portfolio building and job preparation, we
+                        guide you through each step of your design journey.
+                    </p>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <a href="https://wa.me/918329200778" target="_blank" class="whatsapp-row">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <strong>What’s App</strong>
+                        </a>
+
+                        <p>Email:-
+                            <a href="mailto:info@trivikratech.com">Info@Trivikratech.com</a>
+                        </p>
+
+                        <p>Phone:-
+                            <a href="tel:+918329200778">+91 8329200778</a>
+                        </p>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="contact-buttons">
+                        <a href="#" class="footer-btn primary-btn">Get Course Details</a>
+                        <a href="#" class="footer-btn-out outline-btn">Talk to a Counselor</a>
+                    </div>
+
+                    <!-- Logo -->
+                    <div class="brand mt-5">
+                        <img src="./assets/logo.png" alt="Trivikra Tech" class="brand-logo">
+                    </div>
+                </div>
+
+
+                <!-- RIGHT FORM -->
+                <div class="col-lg-6">
+                    <div class="form-card">
+                        <h4 class="form-title">Drop Your Requirements</h4>
+
+                        <form id="enquiryForm">
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Name</label>
+                                <input type="text" name="name" class="form-control" placeholder="Ravi Kumar" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Email</label>
+                                <input type="email" name="email" class="form-control"
+                                    placeholder="ravikumar09@gmail.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Contact No</label>
+                                <input type="text" name="phone" class="form-control" placeholder="+91 1234567890"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Select Training Program</label>
+                                <select class="form-select" name="service" required>
+                                    <option value="">Select Training Program</option>
+                                    <option>UI Design</option>
+                                    <option>UX Design</option>
+                                    <option>UI UX Design</option>
+                                    <option>UI UX Design & Development</option>
+                                    <option>Graphic Design</option>
+                                    <option>Frontend Development</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    Describe Your Work <span>(Optional)</span>
+                                </label>
+                                <textarea name="message" class="form-control" rows="4"
+                                    placeholder="Describe Your Project here..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn submit-btn w-100">
+                                Submit
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+        <div class="container">
+
+            <!-- TOP FOOTER -->
+            <div class="row gy-5">
+
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h3 class="footer-logo">Trivikra Tech Pvt. Ltd.</h3>
+                    <p class="footer-desc">
+                        UI/UX Design, SaaS Dashboards, and Enterprise Product Experiences that Drive Growth.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li>Home</li>
+                        <li>Blog</li>
+                        <li>Case Studies</li>
+                        <li>Industries</li>
+                        <li>Services</li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Our Services</h5>
+                    <ul class="footer-links">
+                        <li>UI/UX Design</li>
+                        <li>Product Design</li>
+                        <li>Mobile App Design</li>
+                        <li>Responsive Web Design</li>
+                        <li>UX Research & Strategy</li>
+                        <li>UI/UX Audit</li>
+                    </ul>
+                </div>
+
+                <!-- Industries -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Industries We Serve</h5>
+                    <ul class="footer-links">
+                        <li>SaaS Products</li>
+                        <li>B2B Solutions</li>
+                        <li>Enterprise Platforms</li>
+                        <li>Dashboard Applications</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- MIDDLE FOOTER -->
+            <div class="row align-items-center footer-middle mt-5 gy-4">
+
+                <!-- Contact -->
+                <div class="col-lg-6">
+                    <div class="footer-contact">
+                        <div class="whatsapp">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <span>What's App</span>
+                        </div>
+
+                        <p>Email:- <strong>Info@Trivikratech.com</strong></p>
+                        <p>Phone:- <strong>+91 8329200778</strong></p>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-6 text-lg-end">
+                    <h5 class="footer-title mb-3">Social Media</h5>
+                    <div class="social-icons">
+                        <img src="./icons/instagram.png" alt="Instagram">
+                        <img src="./icons/linkedinwhite.png" alt="LinkedIn">
+                        <img src="./icons/dribbblefilled.png" alt="Dribbble">
+                        <img src="./icons/behance.png" alt="Behance">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM FOOTER -->
+            <div class="footer-bottom mt-5 text-center">
+                <p>
+                    © 2025 <strong>Trivikra Tech Pvt. Ltd.</strong> | Expert in UI/UX design,
+                    product design, SaaS dashboards, enterprise UX, and responsive web solutions.
+                    Delivering faster time-to-market and measurable growth for businesses worldwide.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap Js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript -->
+
+    <script src="./js/script.js"></script>
+
+    <script src="./js/forntendtraining.js"></script>
+</body>
+
+</html>

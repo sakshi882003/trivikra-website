@@ -1,0 +1,134 @@
+<!-- Blog Cards -->
+    <div class="row mt-5">
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="images/blog1.jpg" alt="">
+          <div class="blog-card-body">
+            <h5>UI UX Blog</h5>
+            <a href="#">Read Blog</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="images/blog2.jpg" alt="">
+          <div class="blog-card-body">
+            <h5>UI UX Blog</h5>
+            <a href="#">Read Blog</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="images/blog3.jpg" alt="">
+          <div class="blog-card-body">
+            <h5>UI UX Blog</h5>
+            <a href="#">Read Blog</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- ================= CTA ================= -->
+<section class="cta-section">
+  <div class="container text-white">
+    <h2>Learn UX Design. Start Your Creative Career Today</h2>
+    <p>Join beginner-friendly UX UI courses and build real-world design skills.</p>
+    <a href="#" class="btn btn-light">Enroll Now</a>
+  </div>
+</section>
+
+
+
+
+
+/* ===============================
+   BLOG CARD
+================================ */
+.blog-card {
+  position: relative;
+  height: 360px;
+  border-radius: 22px;
+  overflow: hidden;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+/* IMAGE */
+.blog-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(.23,1,.32,1);
+  will-change: transform;
+}
+
+/* ===============================
+   TITLE + GRADIENT (BOTTOM ONLY)
+================================ */
+.blog-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 45%;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  z-index: 2;
+}
+
+/* gradient behind title */
+.blog-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.85),
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0)
+  );
+  z-index: -1;
+}
+
+/* Title (Project X) */
+.blog-overlay h5 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  color: #fff;
+  transition: transform .4s ease;
+}
+
+/* Subtitle (Dashboard) */
+.blog-overlay h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 400;
+  color: #eaeaea;
+  transition: transform .4s ease;
+}
+
+/* Hover Image Zoom */
+.blog-card:hover img {
+  transform: scale(1.10);
+}
+
+/* Hover text motion */
+.blog-card:hover .blog-overlay h5 {
+  transform: translateY(-6px);
+}
+
+.blog-card:hover .blog-overlay h3 {
+  transform: translateY(-6px);
+}
+
+
+https://script.google.com/macros/s/AKfycbxxwFYi2IcLY_de7DmRsTIucKqhFWWtkI1ZQhU8Lw0wwywt-bTKDI1unoUnAv8jtcjIXw/exec

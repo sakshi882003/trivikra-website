@@ -1,0 +1,56 @@
+.section-sub {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.tag {
+    position: relative;
+    background: white;
+    padding: 10px 46px;
+    margin: 8px 8px 0 0;
+    display: inline-block;
+    border-radius: 8px;
+    font-size: 23px;
+    font-weight: 200;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.12);
+    transition: all 0.25s ease-in-out;
+    cursor: default;
+}
+
+/* Top line effect */
+.tag::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background: #213C72;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    transition: width 0.25s ease-in-out;
+}
+
+.tag:hover::before {
+    width: 100%;
+}
+
+/* Keep previous hover lift + shadow */
+.tag:hover {
+    background: #e7efff;
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 14px rgba(0,0,0,0.18);
+}
+
+
+
+.service-card, .service-link {
+    cursor: pointer;
+}

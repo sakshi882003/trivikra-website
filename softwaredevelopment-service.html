@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Trivikra Tech | Software Development</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- web-css -->
+    <link rel="stylesheet" href="./css/webservice.css">
+</head>
+
+<body>
+
+     <!-- ==== Pointer ===== -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="nav-container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="/assets/LOGO white.png" alt="Logo" class="nav-logo">
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- COLLAPSE MENU -->
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <!-- CLOSE BUTTON (MOBILE ONLY) -->
+                <button class="nav-close-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-label="Close menu">
+                    ✕
+                </button>
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/service.html" role="button">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/uiuxdesign-service.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/webdevelopment-service.html">Web Development</a></li>
+                            <li><a class="dropdown-item" href="/appdevelopment-service.html">App Development</a></li>
+                            <li><a class="dropdown-item" href="/softwaredevelopment-service.html">Software Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-service.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/enterprice-service.html">Enterprise Solutions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/training.html" role="button">
+                            Training
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/ui-training.html">UI Design</a></li>
+                            <li><a class="dropdown-item" href="/ux-training.html">UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-design-training.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-development-training.html">UI UX Design &
+                                    Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-training.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/forntend-training.html">Frontend Development</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="/blog.html">Blogs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact.html">Contact</a></li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="nav-btn btn btn-primary px-4" data-bs-toggle="modal"
+                            data-bs-target="#bookCallModal">
+                            Book a Call
+                        </button>
+                    </li>
+
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- BOOK A CALL MODAL -->
+    <div class="modal fade" id="bookCallModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <!-- MODAL HEADER -->
+                <div class="modal-header">
+                    <h5 class="modal-title">Book a Call</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <!-- MODAL BODY -->
+                <div class="modal-body">
+                    <form id="bookCallForm">
+
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="Enter your phone number"
+                                required>
+                        </div>
+
+                        <!-- 🔥 SERVICE / COURSE SELECT -->
+                        <div class="mb-3">
+                            <label class="form-label">Select Service / Course</label>
+                            <select name="service" class="form-select" required>
+                                <option value="">Select an option</option>
+
+                                <optgroup label="Services">
+                                    <option>UI UX Design</option>
+                                    <option>Web Development</option>
+                                    <option>App Development</option>
+                                    <option>Software Development</option>
+                                </optgroup>
+
+                                <optgroup label="Courses">
+                                    <option>UI Design Course</option>
+                                    <option>UX Design Course</option>
+                                    <option>UI UX Design Course</option>
+                                    <option>Frontend Development Course</option>
+                                    <option>Graphic Design Course</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="3"
+                                placeholder="Tell us about your requirement"></textarea>
+                        </div>
+
+                        <!-- Hidden tracking field -->
+                        <input type="hidden" name="source" value="Book Call Modal">
+
+                        <button type="submit" class="open-btn btn-primary w-100">
+                            Submit
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="softwaredevelopment-hero d-flex align-items-center">
+        <div class="overlay"></div>
+
+        <div class="container hero-content min-vh-100 d-flex align-items-center">
+            <div class="row align-items-center text-center text-lg-start gy-4 w-100">
+
+                <h1 class="hero-title">
+                    Scalable UI UX Design & Development Company
+                </h1>
+
+                <p class="hero-subtitle mx-auto">
+                    From startups to enterprises, Trivikra Tech delivers enterprise-ready UI UX Design,
+                    robust web development, and custom software development solutions that scale with business growth.
+                </p>
+
+                <div class="hero-buttons d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="#" class="hero-btn btn-primary btn-lg">Get a Free UX Audit</a>
+                    <a href="#" class="hero-btn-out btn-outline-primary btn-lg">Explore Case Studies</a>
+                </div>
+
+
+                <div class="stats-row mx-auto">
+                    <div class="row hero-stats mt-2 text-center">
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="200">0</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="50">0</h3>
+                            <p>Happy Clients</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="5">0</h3>
+                            <p>Years of Experience</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="98">0</h3>
+                            <p>Satisfaction Rate</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+        </div>
+
+    </section>
+
+    <!-- ======== About Us ========== -->
+    <section class="about-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="about-label">About Us</p>
+            <h2 class="about-title">Design. Technology. Growth.</h2>
+
+            <div class="row align-items-start mt-4 g-4">
+
+                <!-- LEFT -->
+                <div class="col-lg-6">
+                    <img src="./assets/About us image.png" alt="Team Work" class="img-fluid about-image">
+
+                    <p class="about-text mt-4">
+                        Trivikra Tech is a UI UX design company in India specializing in UI UX
+                        design, UX development, and web app development. We help businesses
+                        find a reliable IT company near me by delivering simple, scalable, and
+                        user-focused digital solutions.
+                    </p>
+
+                    <div class="about-buttons d-flex justify-content-left gap-3 flex-wrap">
+                        <a href="#" class="about-btn btn-primary btn-lg">Get a Free UX Audit</a>
+                        <a href="#" class="about-btn-out btn-outline-primary btn-lg">Explore Case Studies</a>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-lg-6 d-flex flex-column gap-4">
+
+                    <div class="info-card">
+                        <h5>Our Mission</h5>
+                        <p>
+                            To deliver impactful digital solutions through UI UX design,
+                            reliable UX development, and scalable web app development that
+                            solve real user needs and support business growth.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h5>Our Vision</h5>
+                        <p>
+                            To become a trusted UI UX design company in India, known for
+                            creating intuitive, high-performance digital experiences that set
+                            new standards in usability and innovation.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h5>Our Purpose</h5>
+                        <p>
+                            To bridge users and technology by building simple, user-focused
+                            digital products as a design-driven IT company near me for growing
+                            businesses.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ======= Services ====== -->
+    <section class="services-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="section-subtitle">Our Services</p>
+            <h2 class="section-title mb-5">Design. Develop. Deliver.</h2>
+
+            <!-- Services Grid -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>Corporate Websites</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Professional brand websites that build trust, showcase your business, and generate
+                                inquiries. Fully responsive, fast & SEO-optimized.
+                            </p>
+                            <img src="./assets/About us image.png" alt="Corporate Websites">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>E-Commerce Websites</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Complete online store setup with product catalog, payment gateway, shipping, and order
+                                management. Sell across India or globally with seamless user experience.
+                            </p>
+                            <img src="./assets/About us image.png" alt="E-Commerce Websites">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>Custom Web Applications</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Workflow automation platforms like CRM, ERP, LMS, SaaS tools, dashboards & tailored
+                                business apps.
+                            </p>
+                            <img src="./assets/About us image.png" alt="Custom Web Applications">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>Web Portals</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Multi-role user portals like Job, Real Estate, Vendor, Marketplace & Student-Teacher
+                                platforms.
+                            </p>
+                            <img src="./assets/About us image.png" alt="Web Portals">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>API Integrations</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Connect with payment gateways, CRM, analytics, shipping, WhatsApp, SMS & marketing
+                                automation tools.
+                            </p>
+                            <img src="./assets/About us image.png" alt="API Integrations">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>Maintenance & Optimization</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Speed optimization, updates, security, hosting management & long-term performance
+                                support.
+                            </p>
+                            <img src="./assets/About us image.png" alt="Maintenance Services">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <a class="service-link" data-bs-toggle="modal" data-bs-target="#bookCallModal">
+                        <div class="service-card">
+                            <div class="service-header">
+                                <h5>UI/UX Design</h5>
+                                <span class="arrow-btn">→</span>
+                            </div>
+                            <p>
+                                Clean, modern interfaces crafted for premium usability, engagement & conversion
+                                performance.
+                            </p>
+                            <img src="./assets/About us image.png" alt="UI/UX Design">
+                        </div>
+                    </a>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ======= technologies we use ====== -->
+    <div class="container py-5">
+        <p class="section-subtitle">Development Technologies</p>
+        <h2 class="section-title">Frontend</h2>
+
+        <div>
+            <span class="tag">React</span>
+            <span class="tag">HTML 5</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Bootstrap</span>
+        </div>
+
+        <h2 class="section-title mt-4">Backend</h2>
+
+        <div>
+            <span class="tag">Node.js</span>
+            <span class="tag">Laravel</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Python</span>
+        </div>
+
+        <h2 class="section-title mt-4">CMS Platforms</h2>
+
+        <div>
+            <span class="tag">WordPress</span>
+            <span class="tag">Shopify</span>
+            <span class="tag">Webflow</span>
+            <span class="tag">WooCommerce</span>
+        </div>
+
+        <h2 class="section-title mt-4">Databases</h2>
+
+        <div>
+            <span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">PostgreSQL</span>
+        </div>
+    </div>
+
+
+    <!-- ======= our work ===== -->
+
+    <section class="work-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="work-subtitle">Our Work</p>
+            <h2 class="work-title mb-5">Work That Delivers Results</h2>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-6">
+                    <div class="work-card">
+                        <img src="./assets/About us image.png" alt="POS System" class="work-img">
+
+                        <div class="work-content">
+                            <div class="work-header">
+                                <h5>Point on sale <span>(POS)</span></h5>
+                                <span class="arrow">→</span>
+                            </div>
+
+                            <p>
+                                We build fast, secure, and scalable websites using modern
+                                technologies, focused on performance, usability, and business goals.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-6">
+                    <div class="work-card">
+                        <img src="./assets/About us image.png" alt="Recordo App" class="work-img">
+
+                        <div class="work-content">
+                            <div class="work-header">
+                                <h5>Recordo <span>(Call Recording App)</span></h5>
+                                <span class="arrow">→</span>
+                            </div>
+
+                            <p>
+                                Our app development services deliver user-friendly, high-performance
+                                mobile applications designed for seamless user experiences across devices.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= FAQ -->
+    <section class="faq-slider">
+
+
+        <div class="faq-slider">
+            <h2 class=" section-title  mb-4">FAQs - Section 1</h2>
+
+
+            <div class="faq-slider">
+
+                <div class="faq-track">
+                    <!-- Original FAQs -->
+                    <div class="faq-card">
+                        <h6>Q1. What is this course about?</h6>
+                        <p>This course prepares learners for professional UI Design roles using Figma, FigJam, and
+                            Behance. You’ll master responsive layouts, design systems, and portfolio presentation.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q2. Do I need any prior design experience to join?</h6>
+                        <p>No prior experience is required. This program starts with UI fundamentals and gradually moves
+                            to advanced design workflows.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q3. Who is this course ideal for?</h6>
+                        <p>It’s perfect for students, freshers, graphic designers, or anyone looking to start a career
+                            as a UI Designer or Product Designer.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q4. What is the duration and schedule of the program?</h6>
+                        <p>It’s a 2-month (8-week) program with around 60 total hours, conducted 4 days a week for 2
+                            hours/day.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q5. How can I enroll?</h6>
+                        <p>You can enroll through the official UI UX Cloud website or contact the trainer (Ajinkya
+                            Kulthe) directly for upcoming batch details.
+                        </p>
+                    </div>
+
+                    <!-- Duplicate FAQs (for seamless loop) -->
+
+
+                    <div class="faq-card">
+                        <h6>Q6. Does this course include placement assistance?</h6>
+                        <p>Yes, Trivikratech provides career guidance, LinkedIn portfolio review, and interview tips to
+                            prepare you for MNC and startup roles.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q7. Can I add this certificate to my resume or LinkedIn?<h6>
+                                <p>Absolutely! The certification is digital and shareable — you can showcase it on
+                                    LinkedIn, Behance, or your portfolio website.
+                                </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q8. What support is provided after course completion?</h6>
+                        <p>Post-course, learners get:
+                            Access to alumni community
+                            Guidance on freelance projects
+                            Portfolio improvement feedback
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q9. Is this course online or offline?</h6>
+                        <p>The training can be delivered online (live interactive sessions) or offline (studio-based
+                            batches) — depending on the schedule.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q10. What makes this course different from YouTube or self-learning?</h6>
+                        <p>This is a guided professional training, not just tutorials. You’ll receive:
+                            Structured learning path
+                            Practical projects
+                            Personal feedback
+                            Portfolio and career support
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-track mt-5 desktop-display">
+
+
+                    <!-- .....................seconnsd line.................. -->
+                    <!-- Original FAQs -->
+                    <div class="faq-card ">
+                        <h6>Q11. Which tools will I learn in this course?</h6>
+                        <p>You’ll master:
+                            Figma – Core UI Design, Auto Layout, and Design Systems
+                            FigJam – Brainstorming and Flow Mapping
+                            Behance & Dribbble – Portfolio and Case Study Presentation
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q12: Why is UI/UX design important for my business?</h6>
+                        <p>A good UI/UX ensures better usability, higher conversions, and long-term customer loyalty.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q13. Will I learn prototyping and animation?</h6>
+                        <p>Yes! Week 6 is fully focused on Interaction Design & Prototyping using Figma’s Smart Animate
+                            and Micro-interactions.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q14. Is coding knowledge required for this course?</h6>
+                        <p>No, this is a pure design-focused course — you’ll learn visual design, layout systems, and
+                            documentation, not coding.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q15. Are there hands-on exercises in every week?</h6>
+                        <p>Yes, each week includes exercises and mini-projects like responsive screens, design systems,
+                            and case studies.
+                        </p>
+                    </div>
+
+                    <!-- Duplicate FAQs (for seamless loop) -->
+
+
+                    <div class="faq-card">
+                        <h6>Q16. What is the Capstone Project?</h6>
+                        <p>In Week 8, you’ll design a full app UI (3–5 screens, responsive) and present it as your final
+                            Behance project.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q17. Will I receive feedback on my designs?</h6>
+                        <p>AYes, you’ll get peer review sessions and trainer feedback to improve your work before the
+                            final presentation.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q18. Do I get a certificate after completing the course?</h6>
+                        <p>Yes, you’ll earn a UI Design Professional Certificate (MNC-Level) awarded by UI UX Cloud,
+                            after project evaluation and portfolio review.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q19. How will this course help build my portfolio?</h6>
+                        <p>By the end of the course, you’ll have at least 2 mini-projects, 1 case study, and 1 capstone
+                            project uploaded on Behance or Dribbble.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q20. What kind of job roles can I apply for after completing this course?</h6>
+                        <p>You’ll be ready for roles such as:
+                            Junior UI Designer
+                            Product Designer
+                            Design System Associate
+                            Visual Designer
+                            Freelance UI Designer
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===== why choose us ===== -->
+    <section class="why-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="why-subtitle">Why Choose Us?</p>
+            <h2 class="why-title mb-5">Why Choose Us?</h2>
+
+            <!-- Feature Cards -->
+            <div class="row g-4 mb-5">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/innovation.png" alt="Innovation">
+                        </div>
+                        <h5>Innovation</h5>
+                        <p>
+                            We apply modern technologies and creative strategies to build innovative
+                            digital solutions, including custom software development, Android app
+                            development, and scalable web-based platforms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/quality.png" alt="Quality Focused">
+                        </div>
+                        <h5>Quality-Focused</h5>
+                        <p>
+                            Our quality-driven process ensures every solution meets high standards
+                            of usability, performance, and stability—whether it’s custom software
+                            development or an ecommerce website solution.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/value.png" alt="Value for Money">
+                        </div>
+                        <h5>Value for Money</h5>
+                        <p>
+                            We deliver cost-effective digital solutions without sacrificing quality,
+                            ensuring strong business value across Android app development, ecommerce
+                            websites, and enterprise-level systems.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Box -->
+            <div class="cta-box">
+                <h4>Do you want to explore our outstanding work?</h4>
+                <p>
+                    We build digital products that blend strong design with robust technology.
+                    From custom software development to Android app development and ecommerce
+                    solutions, our work is focused on usability, scalability, and measurable results.
+                </p>
+
+                <div class="cta-actions">
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/dribbble.png" alt="Dribbble">
+                        <span>Dribbble</span>
+                    </a>
+
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/linkedin.png" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="#" class="cta-btn mt-2">
+                        <img src="./icons/phone.png" alt="Contact">
+                        <span>Contact Us</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- ====== contact From ====== -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row align-items-start g-5">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                    <h2 class="contact-title">
+                        Let’s Build Your Next<br>
+                        Digital Experience
+                    </h2>
+
+                    <p class="contact-highlight">
+                        Have an idea? Drop your requirement we’ll bring it to life!
+                    </p>
+
+                    <p class="contact-desc">
+                        Got a vision in mind? Drop your requirement and let us handle the rest.
+                        From concept to creation, we craft solutions tailored just for you —
+                        fast, professional, and hassle-free.
+                    </p>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <a href="https://wa.me/918329200778" target="_blank" class="whatsapp-row">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <strong>What’s App</strong>
+                        </a>
+
+                        <p>Email:-
+                            <a href="mailto:info@trivikratech.com">Info@Trivikratech.com</a>
+                        </p>
+
+                        <p>Phone:-
+                            <a href="tel:+918329200778">+91 8329200778</a>
+                        </p>
+                    </div>
+
+
+
+                    <!-- Buttons -->
+                    <div class="contact-buttons">
+                        <a href="#" class="footer-btn primary-btn">Get a Free UX Audit</a>
+                        <a href="#" class="footer-btn-out outline-btn">Book A Call</a>
+                    </div>
+
+                    <!-- Logo -->
+                    <div class="brand mt-5">
+                        <img src="./assets/logo.png" alt="Trivikra Tech" class="brand-logo">
+                    </div>
+                </div>
+
+                <!-- RIGHT FORM -->
+                <div class="col-lg-6">
+                    <div class="form-card">
+                        <h4 class="form-title">Drop Your Requirements</h4>
+
+                        <form id="enquiryForm">
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Name</label>
+                                <input type="text" name="name" class="form-control" placeholder="Ravi Kumar" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Email</label>
+                                <input type="email" name="email" class="form-control"
+                                    placeholder="ravikumar09@gmail.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Contact No</label>
+                                <input type="text" name="phone" class="form-control" placeholder="+91 1234567890"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Select Service</label>
+                                <select class="form-select" name="service" required>
+                                    <option value="">Select Service</option>
+                                    <option>UI UX Design</option>
+                                    <option>Web Development</option>
+                                    <option>App Development</option>
+                                    <option>Software Development</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    Describe Your Work <span>(Optional)</span>
+                                </label>
+                                <textarea name="message" class="form-control" rows="4"
+                                    placeholder="Describe Your Project here..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn submit-btn w-100">
+                                Submit
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <!-- TOP FOOTER -->
+            <div class="row gy-5">
+
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h3 class="footer-logo">Trivikra Tech Pvt. Ltd.</h3>
+                    <p class="footer-desc">
+                        UI/UX Design, SaaS Dashboards, and Enterprise Product Experiences that Drive Growth.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li>Home</li>
+                        <li>Blog</li>
+                        <li>Case Studies</li>
+                        <li>Industries</li>
+                        <li>Services</li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Our Services</h5>
+                    <ul class="footer-links">
+                        <li>UI/UX Design</li>
+                        <li>Product Design</li>
+                        <li>Mobile App Design</li>
+                        <li>Responsive Web Design</li>
+                        <li>UX Research & Strategy</li>
+                        <li>UI/UX Audit</li>
+                    </ul>
+                </div>
+
+                <!-- Industries -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Industries We Serve</h5>
+                    <ul class="footer-links">
+                        <li>SaaS Products</li>
+                        <li>B2B Solutions</li>
+                        <li>Enterprise Platforms</li>
+                        <li>Dashboard Applications</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- MIDDLE FOOTER -->
+            <div class="row align-items-center footer-middle mt-5 gy-4">
+
+                <!-- Contact -->
+                <div class="col-lg-6">
+                    <div class="footer-contact">
+                        <div class="whatsapp">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <span>What's App</span>
+                        </div>
+
+                        <p>Email:- <strong>Info@Trivikratech.com</strong></p>
+                        <p>Phone:- <strong>+91 8329200778</strong></p>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-6 text-lg-end">
+                    <h5 class="footer-title mb-3">Social Media</h5>
+                    <div class="social-icons">
+                        <img src="./icons/instagram.png" alt="Instagram">
+                        <img src="./icons/linkedinwhite.png" alt="LinkedIn">
+                        <img src="./icons/dribbblefilled.png" alt="Dribbble">
+                        <img src="./icons/behance.png" alt="Behance">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM FOOTER -->
+            <div class="footer-bottom mt-5 text-center">
+                <p>
+                    © 2025 <strong>Trivikra Tech Pvt. Ltd.</strong> | Expert in UI/UX design,
+                    product design, SaaS dashboards, enterprise UX, and responsive web solutions.
+                    Delivering faster time-to-market and measurable growth for businesses worldwide.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap Js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript -->
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

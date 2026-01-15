@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>UI Design Training Course | Figma, Design Systems & Portfolio | Trivikra Tech</title>
+
+    <meta name="description"
+        content="Learn modern UI design using Figma, Auto Layout, Components & Design Systems. 8-week professional UI training with portfolio projects, certificates & career support. Beginner-friendly — ideal for students, freshers & career switchers." />
+
+    <link rel="canonical" href="https://www.trivikratech.com/ui-training.html" />
+
+    <meta name="keywords"
+        content="UI Design Training, UI Course, Figma Training, UI Portfolio Course, UI UX Training, Design Systems Course, Auto Layout Training, UI Design Certification, UI Career Training, UI Design Bootcamp, Beginner UI Design Course, UI Internships, UI Design for Students" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="UI Design Training Course — Figma + Design Systems — Trivikra Tech" />
+    <meta property="og:description"
+        content="8-week UI course with projects, certification, and portfolio support. Learn Figma, design systems, auto layout, responsive UI & prototyping." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.trivikratech.com/ui-training.html" />
+    <meta property="og:site_name" content="Trivikra Tech" />
+    <meta property="og:image" content="https://www.trivikratech.com/assets/ui-training-cover.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="UI Design Training — Figma + Design Systems" />
+    <meta name="twitter:description"
+        content="Learn modern UI workflows, responsive layouts, components & portfolio building." />
+    <meta name="twitter:image" content="https://www.trivikratech.com/assets/ui-training-cover.jpg" />
+
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Trivikra Tech Pvt. Ltd." />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- remixi Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- ===== UI Trainig Css ======-->
+    <link rel="stylesheet" href="/css/ui-training.css">
+</head>
+
+<body>
+    <!-- ==== Pointer ===== -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="nav-container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#">
+                <img src="/assets/LOGO white.png" alt="Logo" class="nav-logo">
+            </a>
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- COLLAPSE MENU -->
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <!-- CLOSE BUTTON (MOBILE ONLY) -->
+                <button class="nav-close-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-label="Close menu">
+                    ✕
+                </button>
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/service.html" role="button">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/uiuxdesign-service.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/webdevelopment-service.html">Web Development</a></li>
+                            <li><a class="dropdown-item" href="/appdevelopment-service.html">App Development</a></li>
+                            <li><a class="dropdown-item" href="/softwaredevelopment-service.html">Software
+                                    Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-service.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/enterprice-service.html">Enterprise Solutions</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="/training.html" role="button">
+                            Training
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/ui-training.html">UI Design</a></li>
+                            <li><a class="dropdown-item" href="/ux-training.html">UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-design-training.html">UI UX Design</a></li>
+                            <li><a class="dropdown-item" href="/uiux-development-training.html">UI UX Design &
+                                    Development</a></li>
+                            <li><a class="dropdown-item" href="/graphic-training.html">Graphic Design</a></li>
+                            <li><a class="dropdown-item" href="/forntend-training.html">Frontend Development</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="/blog.html">Blogs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact.html">Contact</a></li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button class="nav-btn btn btn-primary px-4" data-bs-toggle="modal"
+                            data-bs-target="#bookCallModal">
+                            Book a Call
+                        </button>
+                    </li>
+
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- BOOK A CALL MODAL -->
+    <div class="modal fade" id="bookCallModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <!-- MODAL HEADER -->
+                <div class="modal-header">
+                    <h5 class="modal-title">Book a Call</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <!-- MODAL BODY -->
+                <div class="modal-body">
+                    <form id="bookCallForm">
+
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control" placeholder="Enter your email"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="Enter your phone number"
+                                required>
+                        </div>
+
+                        <!-- 🔥 SERVICE / COURSE SELECT -->
+                        <div class="mb-3">
+                            <label class="form-label">Select Service / Course</label>
+                            <select name="service" class="form-select" required>
+                                <option value="">Select an option</option>
+
+                                <!-- <optgroup label="Services">
+                                    <option>UI UX Design</option>
+                                    <option>Web Development</option>
+                                    <option>App Development</option>
+                                    <option>Software Development</option>
+                                </optgroup> -->
+
+                                <optgroup label="Courses">
+                                    <option>UI Design Course</option>
+                                    <option>UX Design Course</option>
+                                    <option>UI UX Design Course</option>
+                                    <option>UI UX Design & Development</option>
+                                    <option>Frontend Development Course</option>
+                                    <option>Graphic Design Course</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="3"
+                                placeholder="Tell us about your requirement"></textarea>
+                        </div>
+
+                        <!-- Hidden tracking field -->
+                        <input type="hidden" name="source" value="Book Call Modal">
+
+                        <button type="submit" class="open-btn btn-primary w-100">
+                            Submit
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- ================= HERO ================= -->
+    <section id="hero" class="uitraining-hero d-flex align-items-center">
+        <div class="overlay"></div>
+
+        <div class="container hero-content min-vh-100 d-flex align-items-center">
+            <div class="row align-items-center text-center text-lg-start gy-4 w-100">
+
+                <h1 class="hero-title">
+                    Transform Ideas Into Beautiful Digital Interfaces
+                </h1>
+
+                <h3 class="h3-text">A professional UI design training for apps, websites, and digital products.</h3>
+
+                <p class="hero-subtitle mx-auto">
+                    Learn visual hierarchy, typography, grids, and interaction patterns through practical projects.
+                    Develop strong visual skills and build UI screens that stand out across digital platforms.
+                </p>
+
+                <div class="hero-buttons d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="#" class="hero-btn btn-primary btn-lg">Explore Curriculum</a>
+                    <a href="#" class="hero-btn-out btn-outline-primary btn-lg">Schedule a Call</a>
+                </div>
+
+
+                <div class="stats-row mx-auto">
+                    <div class="row hero-stats mt-2 text-center">
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="200">0</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="50">0</h3>
+                            <p>Happy Clients</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="5">0</h3>
+                            <p>Years of Experience</p>
+                        </div>
+
+                        <div class="col-md-3 col-6">
+                            <h3 class="counter" data-target="98">0</h3>
+                            <p>Satisfaction Rate</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+        </div>
+
+    </section>
+
+
+
+    <!-- ========= about Program ========== -->
+    <section class="program-section">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT SIDE : ACCORDION -->
+                <div class="col-lg-6">
+
+                    <div class="section-subtitle">About the Program</div>
+                    <h2 class="section-title">UI Design (User Interface Design)</h2>
+
+                    <div class="accordion" id="uiAccordion">
+
+                        <!-- Accordion Item 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#uiOne"
+                                    data-image="./assets/whatisuidesign.jpg">
+                                    What is UI Design? (Simple Explanation)
+                                </button>
+                            </h2>
+                            <div id="uiOne" class="accordion-collapse collapse show" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    UI Design (User Interface Design) focuses on how digital products look and function.
+                                    It includes layouts, colors, typography, buttons, icons, and visual components that
+                                    make
+                                    websites and apps modern, consistent, and easy to use. Today designers use tools
+                                    like
+                                    Figma to build responsive screens, components, and interactive prototypes for
+                                    real-world
+                                    products.
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/whatisuidesign.jpg" class="img-fluid mobile-accordion-img mt-3"
+                                        alt="UI Design">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#uiTwo" data-image="./assets/work.jpg">
+                                    What Will Students Achieve from This Course?
+                                </button>
+                            </h2>
+                            <div id="uiTwo" class="accordion-collapse collapse" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    After completing this UI Design training, students will:
+                                    <ul class="mt-2">
+                                        <li>Design UI screens for web and mobile products</li>
+                                        <li>Use Figma professionally (Auto Layout, Components, Variables, Dev Mode)</li>
+                                        <li>Create responsive layouts and basic design systems</li>
+                                        <li>Build a beginner-friendly UI portfolio</li>
+                                        <li>Prepare for UI jobs, internships or freelance work</li>
+                                    </ul>
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/work.jpg" class="img-fluid mobile-accordion-img mt-3"
+                                        alt="Course Outcomes">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Accordion Item 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" data-bs-toggle="collapse"
+                                    data-bs-target="#uiThree" data-image="./assets/achivement.jpg">
+                                    Is This Course Suitable for Freshers?
+                                </button>
+                            </h2>
+                            <div id="uiThree" class="accordion-collapse collapse" data-bs-parent="#uiAccordion">
+                                <div class="accordion-body">
+                                    Yes, this course is beginner-friendly and suitable for freshers. Training starts
+                                    from design
+                                    basics and moves towards practical UI skills like responsive design, components, and
+                                    prototypes. No prior design or coding knowledge required.
+
+                                    <!-- Mobile Image -->
+                                    <img src="./assets/achivement.jpg" class="img-fluid mobile-accordion-img mt-3"
+                                        alt="Freshers UI Design">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE : IMAGE (Desktop only) -->
+                <div class="col-lg-6 text-center">
+                    <img id="accordionImage" src="./assets/whatisuidesign.jpg" alt="UI Design Illustration"
+                        class="ui-image img-fluid fade-in">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========= join Program ========== -->
+    <section class="join-section py-5">
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="mb-5">
+                <p class="section-subtitle">Join The Program</p>
+                <h2 class="section-title">Who Should Join This Course</h2>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-lightning-fill"></i>
+                            </span>
+                            <h5>Who Should Join This Course</h5>
+                        </div>
+                        <p>
+                            This UI Design Training Program is designed for anyone who wants to build
+                            a strong career in modern interface design using AI UI design techniques
+                            and industry-standard UI design tools.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-backpack-fill"></i>
+                            </span>
+                            <h5>Students & Freshers</h5>
+                        </div>
+                        <p>
+                            Perfect for students and freshers who want to start a career in UI design with structured
+                            learning and a job-ready UI portfolio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-brush-fill"></i>
+                            </span>
+                            <h5>Aspiring UI Designers</h5>
+                        </div>
+                        <p>
+                            Ideal for individuals who want to learn professional UI workflows, improve visual design
+                            skills, and create real-world UI projects.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-circle-square"></i>
+                            </span>
+                            <h5>Graphic Designers (UI Switch)</h5>
+                        </div>
+                        <p>
+                            Best suited for graphic designers planning to move into UI design by upgrading their skills
+                            with digital layouts, components, and interactive design.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-front"></i>
+                            </span>
+                            <h5>Frontend Beginners</h5>
+                        </div>
+                        <p>
+                            Helpful for beginners in frontend development who want to understand UI structure, design
+                            systems, and visual consistency before coding.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="join-card">
+                        <div class="card-header">
+                            <span class="icon">
+                                <i class="bi bi-signpost-2-fill"></i>
+                            </span>
+                            <h5>Career Switchers</h5>
+                        </div>
+                        <p>
+                            A great choice for professionals looking to change careers and enter the design industry
+                            with practical training and portfolio-based learning.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========= What will You Learn ========== -->
+    <section class="learn-section py-5">
+        <div class="container">
+
+            <!-- Subtitle -->
+            <p class="section-subtitle">What Will You Learn</p>
+
+            <!-- Main Title -->
+            <h2 class="section-title">What Will Your Learn</h2>
+
+            <!-- Secondary Title -->
+            <h5 class="mt-4 learn-secondary-title">What Student Get From Us</h5>
+
+            <!-- Paragraph -->
+            <p class="learn-desc mt-2">
+                This UI Design program covers essential skills like visual design, color & typography,
+                responsive layouts, and app/website UI design. You’ll learn using modern UI design tools
+                and AI-driven workflows while building real projects and a job-ready UI portfolio with
+                proper design handoff skills.
+            </p>
+
+            <!-- Key Skills -->
+            <h5 class="learn-secondary-title mt-4">Key Skills</h5>
+
+            <div class="row g-3 mt-2">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">UI Design Principles</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Color & Typography</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Layout & Grid Systems</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">App & Website UI Design</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Responsive UI Basics</div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="skill-card">Portfolio-Ready Project Work</div>
+                </div>
+
+            </div>
+
+            <!-- Center Button -->
+            <div class="text-center mt-5">
+                <a href="#" class="btn syllabus-btn">View Syllabus</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SYLLABUS SECTION -->
+    <section class="curriculum-section py-5">
+        <div class="container">
+            <div class="text-start mb-4">
+                <!-- Subtitle -->
+                <p class="section-subtitle">What Will You Learn</p>
+
+                <!-- Main Title -->
+                <h2 class="section-title">Syllabus That You Learn</h2>
+            </div>
+
+            <div class="row gx-5 align-items-start">
+
+                <!-- LEFT -->
+                <div class="col-lg-7">
+
+                    <!-- Accordion -->
+                    <div class="accordion" id="modulesAccordion">
+
+                        <!-- Week 1 -->
+                        <div class="accordion-item module-card module-card--active mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingOne">
+                                <button class="accordion-button module-btn" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Week 1: UI Foundations & Design Thinking (Beginner)
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Goal: Build strong visual + design thinking foundation.</li>
+                                        <li>What is UI vs UX vs Product Design</li>
+                                        <li>Design Thinking & Human-Centered Approach</li>
+                                        <li>Visual Hierarchy & Composition</li>
+                                        <li>Color Theory, Contrast & Accessibility</li>
+                                        <li>Typography Families, Scales & Grids</li>
+                                        <li>Introducing 4pt / 8pt Spacing System</li>
+                                        <li>Common UI Patterns (Cards, Lists, Navigation)</li>
+                                        <li><strong>Exercise:</strong> Login + Onboarding Screens</li>
+                                        <li><strong>Mini Project:</strong> Personal App Theme + Style Guide</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 2 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingTwo">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                    aria-controls="collapseTwo">
+                                    Week 2: Figma Fundamentals + Auto Layout (Beginner → Intermediate)
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Goal: Gain mastery over Figma’s layout engine</li>
+                                        <li>Figma Interface + Layers</li>
+                                        <li>Frames vs Groups</li>
+                                        <li>Auto Layout (Padding, Alignment, Space Between)</li>
+                                        <li>Constraints & Frame Resizing</li>
+                                        <li>Components + Variants (Hover/Active/Disabled)</li>
+                                        <li>Responsive Header & Navbar Design</li>
+                                        <li><strong>New Concepts:</strong> Figma Variables (Colors, Sizes, Semantic
+                                            Tokens)</li>
+                                        <li><strong>Dev Mode:</strong> Specs → Inspect → Handoff</li>
+                                        <li><strong>Exercise:</strong> Responsive Navigation Bar</li>
+                                        <li><strong>Mini Project:</strong> 3-Screen Responsive App Design</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 3 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingThree">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                    aria-controls="collapseThree">
+                                    Week 3: Responsive UI & Adaptive Layouts (Intermediate)
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Goal: Design for multiple breakpoints like industry designers</li>
+                                        <li>Mobile-First + Desktop-First Approach</li>
+                                        <li>Responsive vs Adaptive UI</li>
+                                        <li>Grid Systems (4, 8, 12 Column)</li>
+                                        <li>Breakpoints (sm / md / lg / xl)</li>
+                                        <li>Viewport Testing in Figma</li>
+                                        <li>Conversion: Desktop → Tablet → Mobile</li>
+                                        <li><strong>Case Study:</strong> Responsive E-commerce Homepage</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Week 4 -->
+                        <div class="accordion-item module-card mb-3">
+                            <h2 class="accordion-header syllbus-bar" id="headingFour">
+                                <button class="accordion-button collapsed module-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false"
+                                    aria-controls="collapseFour">
+                                    Week 4: Design Systems + Tokens (Intermediate → Advanced)
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                data-bs-parent="#modulesAccordion">
+                                <div class="accordion-body module-content">
+                                    <ul class="module-points">
+                                        <li>Goal: Create scalable UI systems used in enterprise products</li>
+                                        <li>Design Tokens (Color, Type, Radius, Shadows, Motion)</li>
+                                        <li>Naming Conventions (Semantic vs Functional Tokens)</li>
+                                        <li>Atomic Design (Atoms → Modules → Pages)</li>
+                                        <li>Component Libraries + Icon Sets</li>
+                                        <li>Documentation + Versioning</li>
+                                        <li>Variables for Light/Dark Modes</li>
+                                        <li><strong>Exercise:</strong> Mini Design System</li>
+                                        <li><strong>Mini Project:</strong> UI Kit + Token Library</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Hidden Modules -->
+                    <div class="collapse" id="moreModules">
+                        <div class="accordion mt-3" id="modulesAccordionHidden">
+
+                            <!-- Week 5 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingFive">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false"
+                                        aria-controls="collapseFive">
+                                        Week 5: Advanced Auto Layout + Component Workflows (Advanced)
+                                    </button>
+                                </h2>
+                                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                    data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Goal: Build dynamic & reusable component systems</li>
+                                            <li>Nested Auto Layout + Complex Grids</li>
+                                            <li>Advanced Variants + Interaction States</li>
+                                            <li>Variables for Multi-Theme Components</li>
+                                            <li>Adaptive Cards, Forms, Tables & Lists</li>
+                                            <li>Component Properties (Boolean, Options, Text)</li>
+                                            <li>Accessibility Compliance in Components</li>
+                                            <li><strong>Challenge:</strong> Adaptive Card System (Web + Mobile)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Week 6 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingSix">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false"
+                                        aria-controls="collapseSix">
+                                        Week 6: Prototyping, Motion & Micro-Interactions (Advanced)
+                                    </button>
+                                </h2>
+                                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                    data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Goal: Bring UI to life & illustrate flows</li>
+                                            <li>Interaction Design Basics</li>
+                                            <li>Smart Animate + Motion Timing</li>
+                                            <li>Overlay Interactions</li>
+                                            <li>Micro-Animations (Hover, Feedback, Loading)</li>
+                                            <li>User Flow Mapping (FigJam)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Week 7 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingSeven">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false"
+                                        aria-controls="collapseSeven">
+                                        Week 7: Real-World UI for Products (Expert)
+                                    </button>
+                                </h2>
+                                <div id="collapseSeven" class="accordion-collapse collapse"
+                                    aria-labelledby="headingSeven" data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Goal: Adapt UI for modern product categories</li>
+                                            <li>SaaS Dashboard UI</li>
+                                            <li>Fintech App UI</li>
+                                            <li>E-commerce UI</li>
+                                            <li>B2B System Screens</li>
+                                            <li>Mobile App + Web App Parity</li>
+                                            <li>Accessibility AA/AAA Compliance</li>
+                                            <li>Localization & RTL UI Design</li>
+                                            <li><strong>Mini Project:</strong> Fintech or SaaS Product Module UI</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Week 8 -->
+                            <div class="accordion-item module-card mb-3">
+                                <h2 class="accordion-header syllbus-bar" id="headingEight">
+                                    <button class="accordion-button collapsed module-btn" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false"
+                                        aria-controls="collapseEight">
+                                        Week 8: Modern Figma Workflows (Expert)
+                                    </button>
+                                </h2>
+                                <div id="collapseEight" class="accordion-collapse collapse"
+                                    aria-labelledby="headingEight" data-bs-parent="#modulesAccordionHidden">
+                                    <div class="accordion-body module-content">
+                                        <ul class="module-points">
+                                            <li>Goal: Use latest ecosystem tools used in modern design teams</li>
+                                            <li><strong>New Features Included:</strong></li>
+                                            <li>✔ Figma Sites → No-code landing pages & micro-sites</li>
+                                            <li>✔ Figma Make → AI-driven UI generation + tokens</li>
+                                            <li>✔ Dev Mode → Inspect → Handoff → Code integrations</li>
+                                            <li>✔ Code Connect → React/Flutter Component Integration</li>
+                                            <li>✔ Version Control → Branching + Merging</li>
+                                            <li><strong>Output Workflows:</strong></li>
+                                            <li>• Dev Handoffs (HTML / CSS / React Specs)</li>
+                                            <li>• Tokens → Code Pipelines</li>
+                                            <li>• Auto Documentation for Design Systems</li>
+                                            <li><strong>Mini Project:</strong> Build & publish a micro-site using Figma
+                                                Sites</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- View All -->
+                    <a class="view-all-btn text-primary d-block mt-2 mb-3" data-bs-toggle="collapse"
+                        data-bs-target="#moreModules">
+                        View All
+                    </a>
+
+                    <!-- Tools Section -->
+                    <div class="tools-section">
+                        <h5 class="tools-title">Tools You'll Learn</h5>
+                        <div class="tools-wrap">
+                            <div class="tool-box"><i class="ri-figma-fill"></i> Figma</div>
+                            <div class="tool-box"><i class="ri-bubble-chart-fill"></i> FigJam</div>
+                            <div class="tool-box"><i class="ri-file-edit-fill"></i> Notion</div>
+                            <div class="tool-box"><i class="ri-shape-line"></i> Miro</div>
+                            <div class="tool-box"><i class="ri-layout-masonry-fill"></i> Zeplin</div>
+                            <div class="tool-box"><i class="ri-todo-fill"></i> Jira</div>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <button class="download-btn btn-primary mt-4 openDownloadForm" data-bs-toggle="modal"
+                        data-bs-target="#bookCallModal">
+                        Download Syllabus
+                    </button>
+
+                </div>
+
+
+                <!-- RIGHT -->
+                <div class="col-lg-5">
+                    <div class="card right-card">
+                        <img src="./assets/syllabusimage.jpg" class="right-image">
+                        <div class="right-desc">
+                            This 8-week, 60-hour professional training helps you design enterprise-grade dashboards and
+                            systems. Includes Capstone & Portfolio.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ====== WHAT YOU WILL GET ====== -->
+    <div class="container py-5">
+
+        <!-- Headings -->
+        <p class="section-subtitle">What You Will Get</p>
+        <h2 class="section-title mb-4">What You Will Get</h2>
+
+        <!-- Benefits -->
+        <div class="benefit row g-3 justify-content-center mb-5">
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Live.jpg" class="icon mb-2" />
+                    <p>Live/Recorded<br>Lecture</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Practical.jpg" class="icon mb-2" />
+                    <p>Practical<br>Assignments</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Mentor.jpg" class="icon mb-2" />
+                    <p>Mentor<br>Feedback</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/ReallUI.jpg" class="icon mb-2" />
+                    <p>Real UI<br>Examples</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-2">
+                <div class="benefit-card text-center">
+                    <img src="./assets/Protfolio.jpg" class="icon mb-2" />
+                    <p>Portfolio<br>Guidance</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <h5 class="section-subtitle fw-bold mb-3">Projects That We Do</h5>
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+
+                    <!-- Coming Soon Overlay -->
+                    <div
+                        class="coming-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                        <span class="coming-text">Coming Soon</span>
+                    </div>
+
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 2</h5>
+                        <h3>Website Design</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+
+                    <!-- Coming Soon Overlay -->
+                    <div
+                        class="coming-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                        <span class="coming-text">Coming Soon</span>
+                    </div>
+
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 2</h5>
+                        <h3>Website Design</h3>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-12 col-md-4">
+                <div class="blog-card position-relative overflow-hidden rounded">
+                    <img src="./assets/About us image.png" class="w-100">
+
+                    <!-- Coming Soon Overlay -->
+                    <div
+                        class="coming-overlay position-absolute top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                        <span class="coming-text">Coming Soon</span>
+                    </div>
+
+                    <div class="blog-overlay position-absolute bottom-0 p-3 text-white">
+                        <h5>Project 2</h5>
+                        <h3>Website Design</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Career Outcome -->
+        <h5 class="section-title mb-3">Career Outcome</h5>
+        <div class="row g-3 mb-5">
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-seedling-line fs-2"></i>
+                    </div>
+                    <h4>Beginner</h4>
+                    <p>Design Intern</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-bar-chart-line fs-2"></i>
+                    </div>
+                    <h4>Intermediate</h4>
+                    <p>Junior UI Designer</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="career-card text-center p-3 rounded border">
+                    <div class="career-icon mb-2">
+                        <i class="ri-award-line fs-2"></i>
+                    </div>
+                    <h4>Skilled</h4>
+                    <p>UI Designer / Product UI Designer</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications -->
+        <h5 class="section-title mb-3">Certification Block</h5>
+        <div class="row g-3 mb-5">
+            <div class="col-12 col-md-6">
+                <img src="./assets/courselatter.jpg" class="w-100 rounded border">
+            </div>
+            <div class="col-12 col-md-6">
+                <img src="./assets/internshiplatter.jpg" class="w-100 rounded border">
+            </div>
+        </div>
+
+        <div class="text-center">
+            <button class="hero-btn btn-primary px-4 py-2 rounded">View Syllabus</button>
+        </div>
+
+    </div>
+
+
+
+
+    <!-- ===== why choose us ===== -->
+    <section class="why-section py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <p class="why-subtitle">Why Choose Us?</p>
+            <h2 class="why-title mb-5">Why Choose Us?</h2>
+
+            <!-- Feature Cards -->
+            <div class="row g-4 mb-5">
+
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/innovation.png" alt="Industry Relevant Curriculum">
+                        </div>
+                        <h5>Industry Relevant Curriculum</h5>
+                        <p>
+                            Our training aligns with modern UI design standards such as responsive layouts, auto layout,
+                            component libraries, design tokens, and prototype handoff workflows used in real companies.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/quality.png" alt="Project-Based Learning">
+                        </div>
+                        <h5>Project-Based Learning</h5>
+                        <p>
+                            Students work on real-world UI projects including SaaS dashboards, fintech apps, ecommerce
+                            UIs,
+                            design systems and micro-interactions to build a strong professional portfolio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="why-card">
+                        <div class="icon-circle">
+                            <img src="./icons/value.png" alt="Beginner Friendly Approach">
+                        </div>
+                        <h5>Beginner Friendly Approach</h5>
+                        <p>
+                            Training starts from fundamentals like color, typography, grids and spacing, and gradually
+                            moves
+                            to advanced UI workflows such as components, variables, design systems and developer
+                            handoff.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CTA Box -->
+            <div class="cta-box">
+                <h4>Want to see what our students build?</h4>
+                <p>
+                    Explore UI projects, responsive designs, interactive prototypes, and design system work built during
+                    the
+                    training using modern tools like Figma, FigJam, and Dev Mode workflows.
+                </p>
+
+                <div class="cta-actions">
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/dribbble.png" alt="Portfolio Showcase">
+                        <span>Portfolio Showcase</span>
+                    </a>
+
+                    <a href="#" class="cta-btn">
+                        <img src="./icons/linkedin.png" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <a href="#" class="cta-btn mt-2">
+                        <img src="./icons/phone.png" alt="Contact">
+                        <span>Contact Us</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ====== FAQ ====== -->
+    <section class="faq-slider">
+
+
+        <div class="faq-slider">
+            <h2 class=" section-title  mb-4">FAQs</h2>
+
+
+            <div class="faq-slider">
+
+                <div class="faq-track">
+                    <!-- Original FAQs -->
+                    <div class="faq-card">
+                        <h6>Q1. What is this course about?</h6>
+                        <p>This course prepares learners for professional UI Design roles using Figma, FigJam, and
+                            Behance. You’ll master responsive layouts, design systems, and portfolio presentation.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q2. Do I need any prior design experience to join?</h6>
+                        <p>No prior experience is required. This program starts with UI fundamentals and gradually moves
+                            to advanced design workflows.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q3. Who is this course ideal for?</h6>
+                        <p>It’s perfect for students, freshers, graphic designers, or anyone looking to start a career
+                            as a UI Designer or Product Designer.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q4. What is the duration and schedule of the program?</h6>
+                        <p>It’s a 2-month (8-week) program with around 60 total hours, conducted 4 days a week for 2
+                            hours/day.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q5. How can I enroll?</h6>
+                        <p>You can enroll through the official UI UX Cloud website or contact the trainer (Ajinkya
+                            Kulthe) directly for upcoming batch details.
+                        </p>
+                    </div>
+
+                    <!-- Duplicate FAQs (for seamless loop) -->
+
+
+                    <div class="faq-card">
+                        <h6>Q6. Does this course include placement assistance?</h6>
+                        <p>Yes, Trivikratech provides career guidance, LinkedIn portfolio review, and interview tips to
+                            prepare you for MNC and startup roles.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q7. Can I add this certificate to my resume or LinkedIn?<h6>
+                                <p>Absolutely! The certification is digital and shareable — you can showcase it on
+                                    LinkedIn, Behance, or your portfolio website.
+                                </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q8. What support is provided after course completion?</h6>
+                        <p>Post-course, learners get:
+                            Access to alumni community
+                            Guidance on freelance projects
+                            Portfolio improvement feedback
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q9. Is this course online or offline?</h6>
+                        <p>The training can be delivered online (live interactive sessions) or offline (studio-based
+                            batches) — depending on the schedule.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q10. What makes this course different from YouTube or self-learning?</h6>
+                        <p>This is a guided professional training, not just tutorials. You’ll receive:
+                            Structured learning path
+                            Practical projects
+                            Personal feedback
+                            Portfolio and career support
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-track mt-5 desktop-display">
+
+
+                    <!-- .....................seconnsd line.................. -->
+                    <!-- Original FAQs -->
+                    <div class="faq-card ">
+                        <h6>Q11. Which tools will I learn in this course?</h6>
+                        <p>You’ll master:
+                            Figma – Core UI Design, Auto Layout, and Design Systems
+                            FigJam – Brainstorming and Flow Mapping
+                            Behance & Dribbble – Portfolio and Case Study Presentation
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q12: Why is UI/UX design important for my business?</h6>
+                        <p>A good UI/UX ensures better usability, higher conversions, and long-term customer loyalty.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q13. Will I learn prototyping and animation?</h6>
+                        <p>Yes! Week 6 is fully focused on Interaction Design & Prototyping using Figma’s Smart Animate
+                            and Micro-interactions.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q14. Is coding knowledge required for this course?</h6>
+                        <p>No, this is a pure design-focused course — you’ll learn visual design, layout systems, and
+                            documentation, not coding.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q15. Are there hands-on exercises in every week?</h6>
+                        <p>Yes, each week includes exercises and mini-projects like responsive screens, design systems,
+                            and case studies.
+                        </p>
+                    </div>
+
+                    <!-- Duplicate FAQs (for seamless loop) -->
+
+
+                    <div class="faq-card">
+                        <h6>Q16. What is the Capstone Project?</h6>
+                        <p>In Week 8, you’ll design a full app UI (3–5 screens, responsive) and present it as your final
+                            Behance project.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q17. Will I receive feedback on my designs?</h6>
+                        <p>AYes, you’ll get peer review sessions and trainer feedback to improve your work before the
+                            final presentation.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q18. Do I get a certificate after completing the course?</h6>
+                        <p>Yes, you’ll earn a UI Design Professional Certificate (MNC-Level) awarded by UI UX Cloud,
+                            after project evaluation and portfolio review.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q19. How will this course help build my portfolio?</h6>
+                        <p>By the end of the course, you’ll have at least 2 mini-projects, 1 case study, and 1 capstone
+                            project uploaded on Behance or Dribbble.
+                        </p>
+                    </div>
+
+                    <div class="faq-card">
+                        <h6>Q20. What kind of job roles can I apply for after completing this course?</h6>
+                        <p>You’ll be ready for roles such as:
+                            Junior UI Designer
+                            Product Designer
+                            Design System Associate
+                            Visual Designer
+                            Freelance UI Designer
+                        </p>
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ====== contact From ====== -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row align-items-start g-5">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6">
+                    <h2 class="contact-title">
+                        Start Your UX/UI Design<br>
+                        Career With the Right Guidance
+                    </h2>
+
+                    <p class="contact-highlight">
+                        Got questions about our training programs? Tell us what you're aiming for!
+                    </p>
+
+                    <p class="contact-desc">
+                        Whether you're a beginner, student, or career switcher, share your goals and we’ll help you pick
+                        the right UX/UI training track. From learning to portfolio building and job preparation, we
+                        guide you through each step of your design journey.
+                    </p>
+
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <a href="https://wa.me/918329200778" target="_blank" class="whatsapp-row">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <strong>What’s App</strong>
+                        </a>
+
+                        <p>Email:-
+                            <a href="mailto:info@trivikratech.com">Info@Trivikratech.com</a>
+                        </p>
+
+                        <p>Phone:-
+                            <a href="tel:+918329200778">+91 8329200778</a>
+                        </p>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="contact-buttons">
+                        <a href="#" class="footer-btn primary-btn">Get Course Details</a>
+                        <a href="#" class="footer-btn-out outline-btn">Talk to a Counselor</a>
+                    </div>
+
+                    <!-- Logo -->
+                    <div class="brand mt-5">
+                        <img src="./assets/logo.png" alt="Trivikra Tech" class="brand-logo">
+                    </div>
+                </div>
+
+
+                <!-- RIGHT FORM -->
+                <div class="col-lg-6">
+                    <div class="form-card">
+                        <h4 class="form-title">Drop Your Requirements</h4>
+
+                        <form id="enquiryForm">
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Name</label>
+                                <input type="text" name="name" class="form-control" placeholder="Ravi Kumar" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Enter Email</label>
+                                <input type="email" name="email" class="form-control"
+                                    placeholder="ravikumar09@gmail.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Contact No</label>
+                                <input type="text" name="phone" class="form-control" placeholder="+91 1234567890"
+                                    required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">Select Training Program</label>
+                                <select class="form-select" name="service" required>
+                                    <option value="">Select Training Program</option>
+                                    <option>UI Design</option>
+                                    <option>UX Design</option>
+                                    <option>UI UX Design</option>
+                                    <option>UI UX Design & Development</option>
+                                    <option>Graphic Design</option>
+                                    <option>Frontend Development</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    Describe Your Work <span>(Optional)</span>
+                                </label>
+                                <textarea name="message" class="form-control" rows="4"
+                                    placeholder="Describe Your Project here..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn submit-btn w-100">
+                                Submit
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <!-- TOP FOOTER -->
+            <div class="row gy-5">
+
+                <!-- Company Info -->
+                <div class="col-lg-4">
+                    <h3 class="footer-logo">Trivikra Tech Pvt. Ltd.</h3>
+                    <p class="footer-desc">
+                        UI/UX Design, SaaS Dashboards, and Enterprise Product Experiences that Drive Growth.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li>Home</li>
+                        <li>Blog</li>
+                        <li>Case Studies</li>
+                        <li>Industries</li>
+                        <li>Services</li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Our Services</h5>
+                    <ul class="footer-links">
+                        <li>UI/UX Design</li>
+                        <li>Product Design</li>
+                        <li>Mobile App Design</li>
+                        <li>Responsive Web Design</li>
+                        <li>UX Research & Strategy</li>
+                        <li>UI/UX Audit</li>
+                    </ul>
+                </div>
+
+                <!-- Industries -->
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="footer-title">Industries We Serve</h5>
+                    <ul class="footer-links">
+                        <li>SaaS Products</li>
+                        <li>B2B Solutions</li>
+                        <li>Enterprise Platforms</li>
+                        <li>Dashboard Applications</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- MIDDLE FOOTER -->
+            <div class="row align-items-center footer-middle mt-5 gy-4">
+
+                <!-- Contact -->
+                <div class="col-lg-6">
+                    <div class="footer-contact">
+                        <div class="whatsapp">
+                            <img src="./icons/whatsblue.png" alt="WhatsApp">
+                            <span>What's App</span>
+                        </div>
+
+                        <p>Email:- <strong>Info@Trivikratech.com</strong></p>
+                        <p>Phone:- <strong>+91 8329200778</strong></p>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-lg-6 text-lg-end">
+                    <h5 class="footer-title mb-3">Social Media</h5>
+                    <div class="social-icons">
+                        <img src="./icons/instagram.png" alt="Instagram">
+                        <img src="./icons/linkedinwhite.png" alt="LinkedIn">
+                        <img src="./icons/dribbblefilled.png" alt="Dribbble">
+                        <img src="./icons/behance.png" alt="Behance">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM FOOTER -->
+            <div class="footer-bottom mt-5 text-center">
+                <p>
+                    © 2025 <strong>Trivikra Tech Pvt. Ltd.</strong> | Expert in UI/UX design,
+                    product design, SaaS dashboards, enterprise UX, and responsive web solutions.
+                    Delivering faster time-to-market and measurable growth for businesses worldwide.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap Js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript -->
+
+    <script src="./js/script.js"></script>
+
+    <script src="./js/uitraining.js"></script>
+</body>
+
+</html>
